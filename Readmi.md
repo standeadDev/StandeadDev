@@ -1,6 +1,6 @@
 # 👩🏻‍💻 StandeadDev
 
-**`Desenvolvedora FullStack`**
+**Analista de Dados-Progamador-Automação **
 
 Me chamo Leonardo Martins Da Silva, tenho 23 anos e sou natural do Campos do jordão. Concluí o ensino médio no TCC. Atualmente, estou cursando Ciencias da Computação e tambem inteligencia artificial, uma na Estacio e outra na Uniasselvi. Sou apaixonado por tecnologia e compartilho meu conhecimento através das minhas redes sociais. 
 
